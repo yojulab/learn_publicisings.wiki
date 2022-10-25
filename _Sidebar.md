@@ -1,4 +1,3 @@
-- [HTML](https://www.w3schools.com/html/default.asp)
 - [CSS](https://www.w3schools.com/css/default.asp)
 - [Bootstrap Versions](https://www.w3schools.com/bootstrap/bootstrap_ver.asp)
 - [JavaScript](https://www.w3schools.com/js/default.asp)
