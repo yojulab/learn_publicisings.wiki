@@ -1,5 +1,4 @@
-## **H**yper**t**ext **M**arkup **L**anguage은 웹페이지 구조를 지정하는 기술 언어
-
+- **H**yper**t**ext **M**arkup **L**anguage은 웹페이지 구조를 지정하는 기술 언어
 - Official Refer : [MDN HTML5](https://developer.mozilla.org/ko/docs/Learn/Getting_started_with_the_web/HTML_basics)
 - Learn Refer : - [HTML](https://www.w3schools.com/html/default.asp)
 
