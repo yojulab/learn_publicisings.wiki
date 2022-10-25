@@ -1,2 +1,5 @@
+- [HTML Tag Varification](https://caniuse.com/)
+- [Github Pages](https://pages.github.com/)
+- [Web Template image Link](https://placeimg.com/)
 - [Bootstrap Versions](https://www.w3schools.com/bootstrap/bootstrap_ver.asp)
 - [JavaScript](https://www.w3schools.com/js/default.asp)
