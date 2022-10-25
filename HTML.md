@@ -5,7 +5,21 @@
 
 ### [Concept and syntax](https://developer.mozilla.org/en-US/docs/Glossary/HTML#concept_and_syntax)
 - ![https://developer.mozilla.org/en-US/docs/Glossary/HTML/anatomy-of-an-html-element.png](https://developer.mozilla.org/en-US/docs/Glossary/HTML/anatomy-of-an-html-element.png)
-
+- HTML formatter
+```
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>This is a title</title>
+  </head>
+  <body>
+    <div>
+        <p>Hello world!</p>
+    </div>
+  </body>
+</html>
+```
+### Block VS Inline Element 
 - Block Element : 언제나 줄바꿈
     ```
     <address><article><aside><blockquote><canvas>
