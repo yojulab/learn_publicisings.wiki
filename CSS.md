@@ -11,7 +11,7 @@
 ### Three Ways to Insert CSS in HTML : https://www.w3schools.com/css/css_howto.asp
 - Inline CSS
 - Internal CSS
-- **External CSS**
+- **External CSS** : 실제 사용 방식
 ```
 <!DOCTYPE html>
 <html>
