@@ -37,11 +37,11 @@
     <q><samp><script><select><small><span><strong>
     <sub><sup><textarea><time><tt>< var >
     ```
-### useful html tags(elements)
+### Useful HTML tags(elements)
 - Basic : [https://www.w3schools.com/tags/ref_byfunc.asp](https://www.w3schools.com/tags/ref_byfunc.asp)
 - Tables
 - Links
 - Images
 - Lists
-- Formatting
+- Forms and Input
 
