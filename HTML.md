@@ -37,6 +37,10 @@
     <q><samp><script><select><small><span><strong>
     <sub><sup><textarea><time><tt>< var >
     ```
+### Box VS Item Element 
+- Box Element : 주로 레이아웃 사용, [시맨틱(Semantic)](https://www.w3schools.com/html/html5_semantic_elements.asp) 등 
+- Item Element : 특정 기능 표현 
+
 ### Useful HTML tags(elements)
 - Basic : [https://www.w3schools.com/tags/ref_byfunc.asp](https://www.w3schools.com/tags/ref_byfunc.asp)
 - Tables
