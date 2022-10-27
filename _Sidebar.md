@@ -3,5 +3,6 @@
 - [Web Template image Link](https://placeimg.com/)
 - [CSS material design](https://m2.material.io/design)
 - [CSS Color picker in Chrome](https://chrome.google.com/webstore)
+- [CSS Playground - Selector](https://flukeout.github.io/)
 - [Github Pages](https://pages.github.com/)
 - [JavaScript Playground](https://codepen.io/)
