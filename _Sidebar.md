@@ -1,5 +1,7 @@
 - [HTML CrossBrowsing Version](https://caniuse.com/)
 - [HTML Tag Varification](https://validator.w3.org/)
 - [Web Template image Link](https://placeimg.com/)
+- [CSS material design](https://m2.material.io/design)
+- [CSS Color picker in Chrome](https://chrome.google.com/webstore)
 - [Github Pages](https://pages.github.com/)
 - [JavaScript Playground](https://codepen.io/)
