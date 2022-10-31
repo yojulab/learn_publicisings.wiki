@@ -5,4 +5,3 @@
 - [CSS Color picker in Chrome](https://chrome.google.com/webstore)
 - [CSS Playground - Selector](https://flukeout.github.io/)
 - [Github Pages](https://pages.github.com/)
-- [JavaScript Playground](https://codepen.io/)
