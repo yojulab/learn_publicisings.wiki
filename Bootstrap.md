@@ -4,6 +4,7 @@
 
 ### Templates : 
 - [Free Bootstrap Themes, Templates, Snippets, and Guides](https://startbootstrap.com/)
+- [w3shcools](https://www.w3schools.com/bootstrap5/bootstrap_templates.php)
 
 ### Beginner Function 
 - [Quick start](https://getbootstrap.com/docs/5.2/getting-started/introduction/)
