@@ -27,9 +27,21 @@
 - Tables : [w3schools](https://www.w3schools.com/bootstrap5/bootstrap_tables.php), [styling of tables](https://getbootstrap.com/docs/5.2/content/tables/)
 - images : [w3schools](https://www.w3schools.com/bootstrap5/bootstrap_images.php)
 - [Content](https://getbootstrap.com/docs/5.2/content/typography/)
-####forms
+#### forms
 - buttons : [w3schools](https://www.w3schools.com/bootstrap5/bootstrap_buttons.php), [w3schools - Groups](https://www.w3schools.com/bootstrap5/bootstrap_button_groups.php)
+- Forms ~ : [w3schools](https://www.w3schools.com/bootstrap5/bootstrap_forms.php)
 
 ### Intermediate Function
+- Grids ~ : [w3schools](https://www.w3schools.com/bootstrap5/bootstrap_grid_system.php)
+#### Navigator 
+- [list_groups](https://www.w3schools.com/bootstrap5/bootstrap_list_groups.php)
+- [Navs](https://www.w3schools.com/bootstrap5/bootstrap_navs.php)
+- [Collapse](https://www.w3schools.com/bootstrap5/bootstrap_collapse.php)
+- [Navbars](https://www.w3schools.com/bootstrap5/bootstrap_navbar.php)
+- [Dropdowns](https://www.w3schools.com/bootstrap5/bootstrap_dropdowns.php)
+- [Pagination](https://www.w3schools.com/bootstrap5/bootstrap_pagination.php)
 
 ### Advanced Function
+- cards : [card](https://www.w3schools.com/bootstrap5/bootstrap_cards.php)
+- Carousel ~ : [Carousel](https://www.w3schools.com/bootstrap5/bootstrap_carousel.php)
+- Flex : [Flex](https://www.w3schools.com/bootstrap5/bootstrap_flex.php)
