@@ -3,8 +3,9 @@
 - Learn Refer : [w3schools](https://www.w3schools.com/bootstrap/bootstrap_ver.asp), [getbootstrap 5.2](https://getbootstrap.com/docs/5.2/getting-started/introduction/)
 
 ### Templates : 
-- [Free Bootstrap Themes, Templates, Snippets, and Guides](https://startbootstrap.com/)
+- [getbootstrap](https://getbootstrap.com/docs/5.2/examples/)
 - [w3shcools](https://www.w3schools.com/bootstrap5/bootstrap_templates.php)
+- [Free Bootstrap Themes, Templates, Snippets, and Guides](https://startbootstrap.com/)
 
 ### Beginner Function 
 - [Quick start](https://getbootstrap.com/docs/5.2/getting-started/introduction/)
