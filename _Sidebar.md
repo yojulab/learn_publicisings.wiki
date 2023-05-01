@@ -10,5 +10,8 @@
 - [Playground - Flexbox](https://flexboxfroggy.com/)
 #### Web Server
 - [Github Pages](https://pages.github.com/)
+#### API Server
+- [mockapi](https://mockapi.io/)
 #### Playground
+- [replit](https://replit.com/)
 - HTML, CSS, etc : https://codepen.io/
