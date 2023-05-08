@@ -1,6 +1,6 @@
 ## Frontend vs Backend
-![](https://www.evertop.pl/wp-content/uploads/2021/03/Front_backend_Obszar-roboczy-1-kopia-26-1024x654.png)
 - refer : https://www.evertop.pl/en/frontend-vs-backend/
+![https://www.evertop.pl/en/frontend-vs-backend/](https://www.evertop.pl/wp-content/uploads/2021/03/Front_backend_Obszar-roboczy-1-kopia-26-1024x654.png)
 
 ## Web(network) app vs Native app
 - 배포 편리성 인한 발전
