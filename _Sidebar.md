@@ -10,7 +10,7 @@
 - [CSS - Selector](https://flukeout.github.io/)
 - [CSS - Flexbox](https://flexboxfroggy.com/)
 - [IDE - replit](https://replit.com/)
-- [IDE - codepen]https://codepen.io/
+- [IDE - codepen](https://codepen.io/)
 #### Templates
 - [Single Page](https://onepagelove.com/)
 #### Web Server
