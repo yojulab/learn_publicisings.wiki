@@ -4,14 +4,16 @@
 - [Web Template image Link](https://placeimg.com/)
 #### CSS
 - [Material design](https://m2.material.io/design)
-- web font : [google](https://fonts.google.com/), [눈누](https://noonnu.cc/)
+- [google font](https://fonts.google.com/), [눈누](https://noonnu.cc/)
 - [Color picker in Chrome](https://chrome.google.com/webstore)
-- [Playground - Selector](https://flukeout.github.io/)
-- [Playground - Flexbox](https://flexboxfroggy.com/)
+#### Playground
+- [CSS - Selector](https://flukeout.github.io/)
+- [CSS - Flexbox](https://flexboxfroggy.com/)
+- [IDE - replit](https://replit.com/)
+- [IDE - codepen]https://codepen.io/
+#### Templates
+- [Single Page](https://onepagelove.com/)
 #### Web Server
 - [Github Pages](https://pages.github.com/)
 #### API Server
 - [mockapi](https://mockapi.io/)
-#### Playground
-- [replit](https://replit.com/)
-- HTML, CSS, etc : https://codepen.io/
